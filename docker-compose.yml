@@ -1,0 +1,8 @@
+# Optional: a local MongoDB for development.  docker compose up -d
+services:
+  mongo:
+    image: mongo:7
+    ports: ["27017:27017"]
+    volumes: ["bookly-data:/data/db"]
+volumes:
+  bookly-data:
